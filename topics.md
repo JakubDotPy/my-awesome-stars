@@ -135,7 +135,6 @@
 - [pwa](#pwa)
 - [python](#python)
 - [python3](#python3)
-- [qt](#qt)
 - [r](#r)
 - [rag](#rag)
 - [raspberry-pi](#raspberry-pi)
@@ -432,7 +431,6 @@
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) - Curated list of project-based tutorials
-- [musescore/MuseScore](https://github.com/musescore/MuseScore) - MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests!
 
 ## crawler 
 
@@ -977,6 +975,7 @@
 - [jonasek369/Plane-Game](https://github.com/jonasek369/Plane-Game) - Plane game in pygame
 - [mschrandt/NPuzzle](https://github.com/mschrandt/NPuzzle) - 
 - [cynrd/blog](https://github.com/cynrd/blog) - 
+- [musescore/MuseScore](https://github.com/musescore/MuseScore) - MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests!
 - [ageron/handson-ml3](https://github.com/ageron/handson-ml3) - A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, Keras and TensorFlow 2.
 - [AnetaPopelova/czechitas-python-a-pp22](https://github.com/AnetaPopelova/czechitas-python-a-pp22) - 
 - [EvaVelechovska/ucime_se_PySimpleGUI](https://github.com/EvaVelechovska/ucime_se_PySimpleGUI) - 
@@ -1122,10 +1121,6 @@
 - [fastapi/typer](https://github.com/fastapi/typer) - Typer, build great CLIs. Easy to code. Based on Python type hints.
 - [celery/celery](https://github.com/celery/celery) - Distributed Task Queue (development branch)
 - [danielwilczak101/EasyGA](https://github.com/danielwilczak101/EasyGA) - EasyGA is a python package designed to provide an easy-to-use Genetic Algorithm. The package is designed to work right out of the box, while also allowing the user to customize features as they see fi
-
-## qt 
-
-- [musescore/MuseScore](https://github.com/musescore/MuseScore) - MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests!
 
 ## r 
 
