@@ -555,6 +555,7 @@
 
 ## electron 
 
+- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
 - [silvermpx/wse](https://github.com/silvermpx/wse) - WSE - WebSocket engine for reactive user interfaces: topics with message recovery, an outbox, presence, clustering without a broker, JWT, E2E encryption and signed messages. Python and Rust backends. 
 
 ## embedded 
@@ -999,6 +1000,7 @@
 
 ## pixel-art 
 
+- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
 - [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor) - PixiEditor is a Universal Editor for all your 2D needs
 
 ## postgresql 
