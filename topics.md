@@ -98,7 +98,6 @@
 - [knowledge-graph](#knowledge-graph)
 - [kotlin](#kotlin)
 - [kubernetes](#kubernetes)
-- [latex](#latex)
 - [learning](#learning)
 - [library](#library)
 - [linux](#linux)
@@ -112,6 +111,7 @@
 - [mcp-server](#mcp-server)
 - [microservices](#microservices)
 - [monitoring](#monitoring)
+- [music](#music)
 - [mysql](#mysql)
 - [nextjs](#nextjs)
 - [no-code](#no-code)
@@ -555,7 +555,6 @@
 
 ## electron 
 
-- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
 - [silvermpx/wse](https://github.com/silvermpx/wse) - WSE - WebSocket engine for reactive user interfaces: topics with message recovery, an outbox, presence, clustering without a broker, JWT, E2E encryption and signed messages. Python and Rust backends. 
 
 ## embedded 
@@ -762,10 +761,6 @@
 
 - [savannahostrowski/debugwand](https://github.com/savannahostrowski/debugwand) - An *experimental* zero-preparation remote debugger for Python applications running in *local* Kubernetes clusters or Docker containers.
 
-## latex 
-
-- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat
-
 ## learning 
 
 - [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) - 📖 A collection of pure bash alternatives to external processes.
@@ -844,6 +839,10 @@
 
 - [bcicen/ctop](https://github.com/bcicen/ctop) - Top-like interface for container metrics
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place
+
+## music 
+
+- [StopBanning/toaster](https://github.com/StopBanning/toaster) - A music visualizer that writes what it hears as live Strudel code, with visuals that move to it. Free in your browser or as an app.
 
 ## mysql 
 
@@ -1000,7 +999,6 @@
 
 ## pixel-art 
 
-- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
 - [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor) - PixiEditor is a Universal Editor for all your 2D needs
 
 ## postgresql 
