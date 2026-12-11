@@ -101,7 +101,7 @@
 
 ## JavaScript 
 
-- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
+- [StopBanning/toaster](https://github.com/StopBanning/toaster) - A music visualizer that writes what it hears as live Strudel code, with visuals that move to it. Free in your browser or as an app.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat
 - [grayashh/buddy-reroll](https://github.com/grayashh/buddy-reroll) - Reroll your Claude Code /buddy companion to any species, rarity, eye, hat, and shiny combo
 - [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) - A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai
