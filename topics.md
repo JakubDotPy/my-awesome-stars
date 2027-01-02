@@ -915,6 +915,7 @@
 
 ## others 
 
+- [RoanBrand/espix](https://github.com/RoanBrand/espix) - A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.
 - [JakubDotPy/connect-fleet-view](https://github.com/JakubDotPy/connect-fleet-view) - Prusa Connect extension: the print farm as racks, shelves and slots, with batch control.
 - [prusa3d/prusa-connect](https://github.com/prusa3d/prusa-connect) - Prusa Connect: a local server for your printers
 - [tywr/Nordwand-Mono](https://github.com/tywr/Nordwand-Mono) - A compact monospace neo-grotesque font designed for developers (and adventurers).
