@@ -37,6 +37,7 @@
 
 ## C 
 
+- [RoanBrand/espix](https://github.com/RoanBrand/espix) - A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.
 - [antirez/c64-hw-simulator](https://github.com/antirez/c64-hw-simulator) - Commodore 64 hardware simulator
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device
 - [colliery-io/graphqlite](https://github.com/colliery-io/graphqlite) - A SQLite extension that adds graph database capabilities with Cypher query language support and built-in graph algorithms.
